@@ -1,2 +1,2 @@
-# geeklink
-Geekhub Configuration Tool
+### Geeklink
+Geekhub Configuration Tool.
